@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Данила Прохоров — Computer Vision Engineer</title>
+  <meta name="description" content="Разрабатываю системы компьютерного зрения для металлургии. Слежение за заготовками, измерение листов, учёт транспорта и диагностика аглотележек.">
+  <meta name="theme-color" content="#0b0c0e">
+  <link rel="icon" href="/logo.svg">
+  <link rel="preload" href="/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/main.js"></script>
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .5a11.8 11.8 0 0 0-3.73 23c.6.1.82-.26.82-.57v-2.2c-3.33.71-4.03-1.42-4.03-1.42-.55-1.37-1.34-1.74-1.34-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.84 1.22 1.84 1.22 1.07 1.81 2.8 1.29 3.48.99.11-.76.42-1.29.76-1.58-2.66-.3-5.46-1.32-5.46-5.88 0-1.3.47-2.36 1.24-3.19-.13-.31-.54-1.52.12-3.16 0 0 1.01-.32 3.3 1.22a11.6 11.6 0 0 1 6 0c2.29-1.54 3.29-1.22 3.29-1.22.67 1.64.25 2.85.13 3.16.77.83 1.23 1.89 1.23 3.19 0 4.57-2.8 5.57-5.48 5.87.43.37.82 1.1.82 2.22v3.25c0 .32.22.68.83.57A11.8 11.8 0 0 0 12 .5"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a href="#about" class="brand" aria-label="Данила Прохоров, в начало"><img src="/logo.svg" width="54" height="39" alt="DP"></a>
+      <nav id="nav" aria-label="Навигация">
+        <a href="#about" aria-current="location">Обо мне</a>
+        <a href="#projects">Проекты</a>
+        <a href="#research">Наука</a>
+        <a href="#skills">Навыки</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="git" href="https://github.com/Provoin77" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub<svg><use href="#external"/></svg></a>
+      <button class="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section id="about" class="wrap hero">
+      <div class="intro">
+        <p class="role">Computer Vision Engineer</p>
+        <h1>Данила<br>Прохоров<span>.</span></h1>
+        <p class="bio">Уже три с половиной года разрабатываю системы компьютерного зрения для металлургии. Люблю сложные задачи — от&nbsp;измерения стальных листов в&nbsp;движении до&nbsp;диагностики оборудования.</p>
+        <div class="actions">
+          <a class="btn primary" href="/resume.pdf" download="Данила Прохоров — Резюме.pdf"><svg><use href="#download"/></svg>Резюме PDF</a>
+          <a class="btn" href="#projects">Мои проекты<svg><use href="#down"/></svg></a>
+        </div>
+      </div>
+      <div class="visual">
+        <div class="grid"></div>
+        <svg class="portrait" viewBox="0 0 640 640" role="img" aria-label="Данила Прохоров, портрет с анимацией распознавания лица">
+          <defs>
+            <clipPath id="silhouette">
+              <path d="M241 89L236 75Q234 69 242 63L239 61Q261 39 284 31Q306 16 329 27Q374 34 370 79L369 108Q381 104 375 131Q371 149 363 152L362 211L381 217L403 228L416 235L451 248Q470 258 476 295L515 430L521 449Q539 468 523 497L518 516Q544 540 513 569L526 566L528 581L509 589L489 640H127L121 605L104 580L91 565L80 538L78 515L101 452L120 371L131 321Q141 269 170 255L191 244Q200 234 230 229L248 215L255 210L256 207Q247 198 248 185L245 173L246 162L243 155L246 142L241 129L239 119L237 110Z"/>
+            </clipPath>
+            <linearGradient id="opacity" x2="0" y2="1">
+              <stop offset=".48" stop-color="white"/><stop offset=".72" stop-color="#aaa"/><stop offset=".92" stop-color="#222"/><stop offset="1" stop-color="black"/>
+            </linearGradient>
+            <mask id="fade"><rect width="640" height="640" fill="url(#opacity)"/></mask>
+            <linearGradient id="scan" x2="0" y2="1"><stop stop-color="#ff702f" stop-opacity="0"/><stop offset="1" stop-color="#ff702f" stop-opacity=".35"/></linearGradient>
+          </defs>
+          <g class="crosses" stroke="currentColor" stroke-width="1.2">
+            <path d="M69 94h14m-7-7v14m445 21h14m-7-7v14M46 402h14m-7-7v14m519-61h14m-7-7v14M472 564h14m-7-7v14"/>
+          </g>
+          <g mask="url(#fade)">
+            <image class="avatar" href="/avatar.jpg" width="640" height="640" clip-path="url(#silhouette)"/>
+          </g>
+          <g class="mesh" stroke="#fff" fill="none" stroke-width=".85">
+            <path opacity=".6" d="M243 113 266 100 308 110 341 133 328 171 302 200 267 214 249 197 246 176 249 154 243 128Z M243 113 257 124 266 100 282 124 308 110 313 151 341 133M243 128 257 124 249 154 270 157 257 124 282 124 270 157 313 151 282 124M246 176 270 157 289 176 313 151 328 171 289 176 302 200 266 187 267 214M249 197 266 187 246 176 289 176 266 187 270 157"/>
+            <path stroke-width="4" stroke-linecap="round" d="M243 113h.1M266 100h.1M308 110h.1M341 133h.1M328 171h.1M302 200h.1M267 214h.1M249 197h.1M246 176h.1M249 154h.1M243 128h.1M257 124h.1M282 124h.1M270 157h.1M313 151h.1M289 176h.1M266 187h.1"/>
+          </g>
+          <g class="focus" fill="none" stroke="currentColor">
+            <rect x="194" y="6" width="217" height="244" stroke-width="1.2" opacity=".8"/>
+            <path stroke-width="4" d="M193 6h25M194 6v24M412 6h-25m24 0v24M193 250h25m-24 0v-24m218 24h-25m24 0v-24"/>
+            <g class="sweep"><rect x="195" y="6" width="215" height="48" stroke="none" fill="url(#scan)"/><path d="M195 54H410" stroke-width="2"/></g>
+          </g>
+        </svg>
+        <div class="tag">person <b>0.99</b></div>
+        <div class="readout"><i></i> FACE DETECTED</div>
+      </div>
+    </section>
+    <section id="projects" class="wrap block">
+      <div class="section-title"><h2>Мои проекты</h2>
+        <button id="motion" aria-label="Приостановить анимации" title="Приостановить анимации"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></svg></button>
+      </div>
+      <div id="cards"></div>
+    </section>
+    <section id="research" class="wrap block">
+      <div class="section-title"><h2>Научная деятельность</h2>
+        <button id="science-motion" aria-label="Приостановить анимации" title="Приостановить анимации"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></svg></button>
+      </div>
+      <div id="papers"></div>
+    </section>
+    <section id="skills" class="wrap block">
+      <h2>Навыки</h2>
+      <dl>
+        <div><dt>Компьютерное зрение</dt><dd>OpenCV · PyTorch · Ultralytics · TensorFlow · OCR</dd></div>
+        <div><dt>Машинное обучение</dt><dd>scikit-learn · NumPy · pandas · Flower</dd></div>
+        <div><dt>Разработка</dt><dd>Python · FastAPI · JavaScript · React · Node.js</dd></div>
+        <div><dt>MLOps и инфраструктура</dt><dd>MLflow · DVC · Docker · Linux · Git</dd></div>
+        <div><dt>Базы данных</dt><dd>SQL · PostgreSQL · Oracle</dd></div>
+      </dl>
+      <a href="/resume.pdf" target="_blank" rel="noopener" class="text-link">Открыть резюме в PDF <svg><use href="#external"/></svg></a>
+    </section>
+  </main>
+  <footer class="wrap block" id="contacts">
+    <h2>Контакты</h2>
+    <div class="bottom">
+      <address>
+        <a href="mailto:prokhorov.9898@mail.ru"><span>Email</span> prokhorov.9898@mail.ru</a>
+        <a href="https://t.me/Provoin" target="_blank" rel="noopener"><span>Telegram</span> @Provoin</a>
+      </address>
+      <a href="#about" class="top">Наверх <svg><use href="#down"/></svg></a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="detail-title">
+    <form method="dialog"><button aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button></form>
+    <div id="detail"></div>
+  </dialog>
+</body>
+</html>
